@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SocialVibe</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Using FontAwesome for icons (CDN) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Left Sidebar -->
+        <aside class="left-sidebar">
+            <div class="logo">
+                <h2>Social<span class="highlight">Vibe</span></h2>
+            </div>
+            <nav>
+                <a href="#" class="menu-item active">
+                    <i class="fa-solid fa-house"></i> <span>Home</span>
+                </a>
+                <a href="#" class="menu-item">
+                    <i class="fa-solid fa-compass"></i> <span>Explore</span>
+                </a>
+                <a href="#" class="menu-item">
+                    <i class="fa-solid fa-bell"></i> <span>Notifications</span>
+                    <small class="notification-count">9+</small>
+                </a>
+                <a href="#" class="menu-item">
+                    <i class="fa-solid fa-envelope"></i> <span>Messages</span>
+                </a>
+                <a href="#" class="menu-item">
+                    <i class="fa-solid fa-bookmark"></i> <span>Bookmarks</span>
+                </a>
+                <a href="#" class="menu-item">
+                    <i class="fa-solid fa-chart-line"></i> <span>Analytics</span>
+                </a>
+                <a href="#" class="menu-item">
+                    <i class="fa-solid fa-gear"></i> <span>Settings</span>
+                </a>
+            </nav>
+            <div class="create-post-btn-container">
+                <button class="btn btn-primary btn-lg">Create Post</button>
+            </div>
+
+            <div class="profile-card">
+                <div class="profile-pic">
+                    <img src="https://i.pravatar.cc/150?img=11" alt="Profile">
+                </div>
+                <div class="profile-info">
+                    <h4>Jane Doe</h4>
+                    <p>@janedoe</p>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Feed -->
+        <main class="main-feed">
+            <!-- Stories -->
+            <div class="stories">
+                <div class="story"
+                    style="background-image: url('https://images.unsplash.com/photo-1519681393784-d120267933ba?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');">
+                    <div class="profile-pic">
+                        <img src="https://i.pravatar.cc/150?img=11" alt="">
+                    </div>
+                    <p class="name">Your Story</p>
+                    <div class="add-story-btn"><i class="fa-solid fa-plus"></i></div>
+                </div>
+                <div class="story"
+                    style="background-image: url('https://images.unsplash.com/photo-1494790108377-be9c29b29330?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');">
+                    <div class="profile-pic">
+                        <img src="https://i.pravatar.cc/150?img=32" alt="">
+                    </div>
+                    <p class="name">Lilla James</p>
+                </div>
+                <div class="story"
+                    style="background-image: url('https://images.unsplash.com/photo-1534528741775-53994a69daeb?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');">
+                    <div class="profile-pic">
+                        <img src="https://i.pravatar.cc/150?img=12" alt="">
+                    </div>
+                    <p class="name">Jasmine</p>
+                </div>
+                <div class="story"
+                    style="background-image: url('https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');">
+                    <div class="profile-pic">
+                        <img src="https://i.pravatar.cc/150?img=8" alt="">
+                    </div>
+                    <p class="name">Daniel</p>
+                </div>
+                <div class="story"
+                    style="background-image: url('https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');">
+                    <div class="profile-pic">
+                        <img src="https://i.pravatar.cc/150?img=5" alt="">
+                    </div>
+                    <p class="name">Amber</p>
+                </div>
+            </div>
+
+            <!-- Create Post -->
+            <form class="create-post">
+                <div class="profile-pic">
+                    <img src="https://i.pravatar.cc/150?img=11" alt="">
+                </div>
+                <input type="text" placeholder="What's on your mind, Jane?" id="create-post-input">
+                <button type="submit" class="btn btn-primary">Post</button>
+            </form>
+
+            <!-- Feeds -->
+            <div class="feeds" id="feeds-container">
+                <!-- Posts will be injected here by JS -->
+            </div>
+        </main>
+
+        <!-- Right Sidebar -->
+        <aside class="right-sidebar">
+            <div class="messages">
+                <div class="heading">
+                    <h4>Messages</h4>
+                    <i class="fa-regular fa-pen-to-square"></i>
+                </div>
+                <div class="search-bar">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="search" placeholder="Search messages">
+                </div>
+                <div class="category">
+                    <h6 class="active">Primary</h6>
+                    <h6>General</h6>
+                    <h6 class="message-requests">Requests(7)</h6>
+                </div>
+                <div class="message">
+                    <div class="profile-pic">
+                        <img src="https://i.pravatar.cc/150?img=17" alt="">
+                        <div class="active-dot"></div>
+                    </div>
+                    <div class="message-body">
+                        <h5>Edem Quist</h5>
+                        <p class="text-muted">Just woke up bruh</p>
+                    </div>
+                </div>
+                <div class="message">
+                    <div class="profile-pic">
+                        <img src="https://i.pravatar.cc/150?img=6" alt="">
+                    </div>
+                    <div class="message-body">
+                        <h5>Franca Deila</h5>
+                        <p class="text-bold">Received bruh. Thanks!</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="friend-requests">
+                <h4>Requests</h4>
+                <div class="request">
+                    <div class="info">
+                        <div class="profile-pic">
+                            <img src="https://i.pravatar.cc/150?img=13" alt="">
+                        </div>
+                        <div>
+                            <h5>Hajia Bintu</h5>
+                            <p class="text-muted">8 mutual friends</p>
+                        </div>
+                    </div>
+                    <div class="action">
+                        <button class="btn btn-primary">Accept</button>
+                        <button class="btn">Decline</button>
+                    </div>
+                </div>
+                <div class="request">
+                    <div class="info">
+                        <div class="profile-pic">
+                            <img src="https://i.pravatar.cc/150?img=20" alt="">
+                        </div>
+                        <div>
+                            <h5>Jackline Mensah</h5>
+                            <p class="text-muted">2 mutual friends</p>
+                        </div>
+                    </div>
+                    <div class="action">
+                        <button class="btn btn-primary">Accept</button>
+                        <button class="btn">Decline</button>
+                    </div>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <!-- Theme Customization Modal (Optional, but adds 'premium' feel) -->
+    <div class="customize-theme">
+        <div class="card">
+            <h2>Customize your view</h2>
+            <p class="text-muted">Manage your font size, color, and background.</p>
+
+            <!-- Font Size -->
+            <div class="font-size">
+                <h4>Font Size</h4>
+                <div>
+                    <h6>Aa</h6>
+                    <div class="choose-size">
+                        <span class="font-size-1"></span>
+                        <span class="font-size-2 active"></span>
+                        <span class="font-size-3"></span>
+                        <span class="font-size-4"></span>
+                        <span class="font-size-5"></span>
+                    </div>
+                    <h3>Aa</h3>
+                </div>
+            </div>
+
+            <!-- Color -->
+            <div class="color">
+                <h4>Color</h4>
+                <div class="choose-color">
+                    <span class="color-1 active"></span>
+                    <span class="color-2"></span>
+                    <span class="color-3"></span>
+                    <span class="color-4"></span>
+                    <span class="color-5"></span>
+                </div>
+            </div>
+
+            <!-- Background -->
+            <div class="background">
+                <h4>Background</h4>
+                <div class="choose-bg">
+                    <div class="bg-1 active">
+                        <span></span>
+                        <h5 for="bg-1">Light</h5>
+                    </div>
+                    <div class="bg-2">
+                        <span></span>
+                        <h5>Dim</h5>
+                    </div>
+                    <div class="bg-3">
+                        <span></span>
+                        <h5>Lights Out</h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
